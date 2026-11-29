@@ -67,7 +67,7 @@
       ]
     },
     "DIARY": {
-      "done": 5
+      "done": 6
     }
   },
   "reviews": [
@@ -121,7 +121,8 @@
       "CS": "cs/2026-11-29-tcp와-udp-게임과-결제의-선택.md",
       "BACKEND": "backend/2026-11-29-프록시-직접-만들기-aspect가-뒤에서-하는-일.md",
       "CODING_TEST": "coding-test/2026-11-29-최댓값과-몇-번째인지-기억하기.md",
-      "CODE_REVIEW": "code-review/2026-11-29-회원별-주문-합계-api-리뷰-n1-페이징-long.md"
+      "CODE_REVIEW": "code-review/2026-11-29-회원별-주문-합계-api-리뷰-n1-페이징-long.md",
+      "DIARY": "diary/2026-11-29.md"
     }
   }
 }
