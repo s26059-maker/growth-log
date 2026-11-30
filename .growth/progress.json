@@ -15,16 +15,16 @@
       ]
     },
     "BACKEND": {
-      "done": 6,
+      "done": 7,
       "recentTopics": [
+        "self-invocation",
         "프록시 직접 만들기",
         "AOP와 프록시",
         "전략 패턴 (Map 주입)",
         "@Qualifier와 빈 이름",
         "인터페이스와 @Primary",
         "의존성 주입과 생성자 주입"
-      ],
-      "nextUp": "프록시의 함정 self-invocation: 같은 클래스 안에서 this로 부른 메서드에는 왜 AOP(시간 측정)가 안 먹을까?"
+      ]
     },
     "CODING_TEST": {
       "done": 6,
@@ -126,7 +126,8 @@
       "DIARY": "diary/2026-11-29.md"
     },
     "2026-11-30": {
-      "CS": "cs/2026-11-30-http-상태-코드와-인증인가.md"
+      "CS": "cs/2026-11-30-http-상태-코드와-인증인가.md",
+      "BACKEND": "backend/2026-11-30-self-invocation-안에서-부르면-프록시를-안-거친다.md"
     }
   }
 }
