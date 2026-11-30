@@ -3,8 +3,9 @@
   "startedAt": "2026-11-23",
   "categories": {
     "CS": {
-      "done": 6,
+      "done": 7,
       "recentTopics": [
+        "HTTP 상태 코드와 인증·인가",
         "TCP와 UDP",
         "가상 메모리와 페이징",
         "뮤텍스와 세마포어",
@@ -123,6 +124,9 @@
       "CODING_TEST": "coding-test/2026-11-29-최댓값과-몇-번째인지-기억하기.md",
       "CODE_REVIEW": "code-review/2026-11-29-회원별-주문-합계-api-리뷰-n1-페이징-long.md",
       "DIARY": "diary/2026-11-29.md"
+    },
+    "2026-11-30": {
+      "CS": "cs/2026-11-30-http-상태-코드와-인증인가.md"
     }
   }
 }
