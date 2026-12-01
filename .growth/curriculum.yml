@@ -186,3 +186,21 @@ curriculum:
             - { number: 1717, title: "집합의 표현" }
             - { number: 1197, title: "최소 스패닝 트리" }
             - { number: 2252, title: "줄 세우기" }
+
+    - category: NETWORK
+      # IT네트워크 기능대회 범위. 밑바닥부터: 서브네팅 → 시스코 기본 → 스위칭 → 라우팅 → 서비스 → 서버
+      themes:
+        - name: IP와 서브네팅
+          keywords: [IPv4 주소 구조, 서브넷 마스크와 CIDR, 네트워크·브로드캐스트 주소, 서브네팅 계산, VLSM, IPv6 기초]
+        - name: 시스코 기본 설정
+          keywords: [CLI 모드, hostname과 비밀번호, 인터페이스 IP 설정, show 명령어, 설정 저장, SSH 접속]
+        - name: 스위칭
+          keywords: [VLAN, 트렁크, VLAN 간 라우팅, STP, EtherChannel, 포트 보안]
+        - name: 라우팅
+          keywords: [정적 라우팅, 기본 경로, OSPF, 라우팅 테이블 읽기, 경로 확인]
+        - name: 네트워크 서비스와 보안
+          keywords: [DHCP, NAT와 PAT, ACL, HSRP]
+        - name: 리눅스 서버
+          keywords: [사용자와 권한, 네트워크 설정, DNS(BIND), 웹 서버, 방화벽, SSH]
+        - name: 윈도우 서버
+          keywords: [Active Directory, DNS, DHCP, 그룹 정책, IIS, 파일 공유와 권한]
