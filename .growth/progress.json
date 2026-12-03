@@ -3,8 +3,9 @@
   "startedAt": "2026-11-23",
   "categories": {
     "CS": {
-      "done": 9,
+      "done": 10,
       "recentTopics": [
+        "3-way handshake",
         "OSI 7계층과 스위치·라우터",
         "DNS 조회와 TTL",
         "HTTP 상태 코드와 인증·인가",
@@ -166,6 +167,9 @@
       "CS": "cs/2026-12-02-스위치와-라우터로-보는-osi-7계층.md",
       "NETWORK": "network/2026-12-02-26으로-똑같이-4개-나누기.md",
       "DIARY": "diary/2026-12-02.md"
+    },
+    "2026-12-03": {
+      "CS": "cs/2026-12-03-tcp-3-way-handshake와-세-번인-이유.md"
     }
   }
 }
